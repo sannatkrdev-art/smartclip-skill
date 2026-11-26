@@ -2,6 +2,8 @@
 
 A Claude Code skill that turns one long video into finished Shorts, Reels and a highlight video.
 
+![How smartclip works](assets/demo.gif)
+
 You give it a stream, podcast, interview or gameplay recording. It finds the moments, shows you a plan, and after your yes it builds the clips: tight cuts, a hook, captions, light motion, music and sound. Then it reviews its own work before you see it.
 
 The picking is the point. Editing is kept light on purpose.
