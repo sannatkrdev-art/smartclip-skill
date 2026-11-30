@@ -38,3 +38,7 @@ Clip your own videos, or videos whose owner allows clipping, and credit the sour
 - `references/`: clipping rules, plan template, helper brief, review checklist, music guide.
 - `scripts/`: `prepare`, `scan`, `transcribe`, `tools` (sheet, grid, words, levels), `build_short`, `build_long`, `review`.
 - `fonts/`: Anton and Montserrat (SIL Open Font License, texts in `fonts/licences`).
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
